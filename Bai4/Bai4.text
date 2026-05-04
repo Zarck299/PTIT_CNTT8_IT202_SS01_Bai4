@@ -1,0 +1,9 @@
+Phần phân tích
+ -So sánh giữa 2 cách:
+ Tiêu chí	                 |   Cách 1: Thuộc tính phức hợp       |      Cách 2: Thực thể ADDRESS
+Độ dễ khi vẽ	             |   Rất dễ	                           |     Phức tạp hơn
+Thiết kế ban đầu	         |   Nhanh	                           |     Cần thêm bảng & quan hệ
+Tìm theo Quận (District)	 |   Làm được nhưng kém linh hoạt	   |     Rất dễ (query rõ ràng)
+Tái sử dụng địa chỉ	         |   Không	                           |     Có (nhiều SV chung địa chỉ)
+Mở rộng (ship, GPS, khu vực) |   Khó	                           |     Rất tốt
+Phù hợp bài toán ship	     |   Tạm ổn	                           |     Tốt nhất
